@@ -1,0 +1,32 @@
+print("KIOSK Tiếp nhận bệnh nhân")
+print("Bệnh viện sức khỏe vàng")
+
+patient_id = input("Nhập mã bệnh nhân. \n" "Vi du: BA001\n")
+patient_name = input("Nhập tên bệnh nhân. \n" "Vi du: Tran Quang Long\n")
+patient_age = input("Nhập số tuổi của bệnh nhân. \n" "Vi du: 19\n")
+patient_phone = input("Nhập số điện thoại. \n" "Vi du: 0949231389\n")
+patient_current_temparature = input("Nhập nhiệt độ hiện tại của bệnh nhân. \n" "Vi du: 37\n")
+patient_weight = input("Nhập cân nặng của bệnh nhân. \n" "Vi du: 50\n")
+
+patient_age = int(patient_age)
+patient_current_temparature = float(patient_current_temparature)
+patient_weight = float(patient_weight)
+
+print("Phiếu khám bệnh điện tử")
+print(f"Mã bệnh nhân: {patient_id}")
+print(f"Tên bệnh nhân: {patient_name}")
+print(f"Tuổi của bệnh nhân: {patient_age}")
+print(f"Số điện thoại: {patient_phone}")
+print("Chỉ số cơ thể bệnh nhân")
+print(f"Nhiệt độ cơ thể: {patient_current_temparature} độ C")
+print(f"Cân nặng bệnh nhân: {patient_weight} Kg")
+
+print("Hệ thống")
+print(f"patient_id = {patient_id} | {type(patient_id)}")
+print(f"patient_name = {patient_name} | {type(patient_name)}")
+print(f"patient_age = {patient_age} | {type(patient_age)}")
+print(f"patient_phone = {patient_phone} | {type(patient_phone)}")
+print(f"patient_current_temparature = {patient_current_temparature} | {type(patient_current_temparature)}")
+print(f"patient_weight = {patient_weight} | {type(patient_weight)}")
+
+print("Cảm ơn quý khách đã sử dụng KIOSK")
